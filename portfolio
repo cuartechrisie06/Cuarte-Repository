@@ -1,0 +1,11 @@
+git init
+git status
+git add
+git status 
+get remote -v
+git remote add origin https://github.com/cuartechrisie06/Cuarte-Repository.git
+git commit -m "first commit"
+git config --global user.email "c.cuarte.148291.tc@umindnao.edu.ph"
+git config --global user.name "cuartechrisie06"
+gir commit -m "first commit"
+git push -u orgin master
